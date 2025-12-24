@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Europa con Amor ✈️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 🎵 Música (coloca tu mp3 en /music/europa.mp3) -->
+  <audio id="bg-music" loop>
+    <source src="music/europa.mp3" type="audio/mpeg" />
+  </audio>
+  <button class="music-btn" onclick="toggleMusic()" aria-label="Música">🎵</button>
+
+  <!-- HERO -->
+  <header class="hero fade-in">
+    <div class="hero-content">
+      <h1>Nuestro viaje por Europa</h1>
+      <p>Mayo · Roma → Madrid</p>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <a href="#roma">Roma</a>
+    <a href="#florencia">Florencia + Pisa</a>
+    <a href="#venecia">Venecia</a>
+    <a href="#milan">Milán</a>
+    <a href="#paris">París</a>
+    <a href="#barcelona">Barcelona</a>
+    <a href="#madrid">Madrid</a>
+  </nav>
+
+  <main class="container">
+
+    <!-- 🇮🇹 ROMA -->
+    <section class="city reveal" id="roma">
+      <h2>🇮🇹 Roma</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 6 – Roma histórico</h3>
+        <img src="images/roma-1.jpg" alt="Roma histórico" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Coliseo</li>
+          <li>11:30 – Foro Romano + Palatino</li>
+          <li>14:00 – Almuerzo</li>
+          <li>15:30 – Plaza Venecia</li>
+          <li>16:30 – Panteón</li>
+          <li>18:00 – Piazza Navona</li>
+          <li>20:00 – Cena en Trastevere</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 7 – Vaticano</h3>
+        <img src="images/roma-2.jpg" alt="Vaticano" class="day-image">
+        <ul>
+          <li>08:00 – Desayuno</li>
+          <li>09:00 – Museos Vaticanos</li>
+          <li>12:00 – Capilla Sixtina</li>
+          <li>13:30 – Almuerzo</li>
+          <li>15:00 – Basílica San Pedro</li>
+          <li>17:00 – Castillo Sant’Angelo</li>
+          <li>19:30 – Cena</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 8 – Roma + traslado</h3>
+        <img src="images/roma-3.jpg" alt="Roma + traslado" class="day-image">
+        <ul>
+          <li>08:30 – Fontana di Trevi</li>
+          <li>09:30 – Plaza de España</li>
+          <li>11:00 – Campo de’ Fiori</li>
+          <li>13:00 – Almuerzo</li>
+          <li>15:00 – Trastevere (día)</li>
+          <li>19:00 – Cena ligera</li>
+          <li>21:00 – Traslado a estación</li>
+          <li>22:00 – Tren nocturno Roma → Florencia</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 🇮🇹 FLORENCIA + PISA -->
+    <section class="city reveal" id="florencia">
+      <h2>🇮🇹 Florencia + Pisa</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 9 – Pisa (mañana) + Florencia (tarde)</h3>
+        <img src="images/florencia-1.jpg" alt="Pisa + Florencia" class="day-image">
+        <ul>
+          <li>05:00 – Llegada a Florencia</li>
+          <li>05:15 – Dejar maletas / café</li>
+          <li>05:45 – Tren Florencia → Pisa</li>
+          <li>07:00 – Llegada a Pisa</li>
+          <li>07:30 – Plaza de los Milagros</li>
+          <li>09:00 – Torre de Pisa (exterior)</li>
+          <li>10:30 – Paseo centro</li>
+          <li>11:00 – Tren Pisa → Florencia</li>
+          <li>13:00 – Llegada a Florencia</li>
+          <li>14:00 – Check-in / descanso</li>
+          <li>15:30 – Duomo (exterior)</li>
+          <li>16:30 – Piazza della Signoria</li>
+          <li>17:30 – Ponte Vecchio</li>
+          <li>18:30 – Mercato Centrale</li>
+          <li>20:00 – Cena</li>
+          <li>Noche en Florencia</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 🇮🇹 VENECIA -->
+    <section class="city reveal" id="venecia">
+      <h2>🇮🇹 Venecia</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 10 – Llegada + Venecia</h3>
+        <img src="images/venecia-1.jpg" alt="Llegada a Venecia" class="day-image">
+        <ul>
+          <li>02:00 – Salida Florencia → Venecia</li>
+          <li>06:00 – Llegada a Venecia</li>
+          <li>06:30 – Desayuno</li>
+          <li>07:30 – Paseo libre (ciudad vacía)</li>
+          <li>09:30 – Plaza San Marcos</li>
+          <li>10:30 – Basílica San Marcos</li>
+          <li>12:00 – Palacio Ducal</li>
+          <li>14:00 – Almuerzo</li>
+          <li>15:30 – Vaporetto Gran Canal</li>
+          <li>17:30 – Dorsoduro</li>
+          <li>20:00 – Cena</li>
+          <li>Noche en Venecia</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 11 – Venecia completo</h3>
+        <img src="images/venecia-2.jpg" alt="Venecia completo" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Mercado de Rialto</li>
+          <li>11:00 – Paseo canales</li>
+          <li>13:00 – Almuerzo</li>
+          <li>15:00 – Cannaregio</li>
+          <li>18:00 – Descanso</li>
+          <li>20:00 – Cena</li>
+          <li>Noche en Venecia</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 🇮🇹 MILÁN -->
+    <section class="city reveal" id="milan">
+      <h2>🇮🇹 Milán</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 12 – Llegada desde Venecia</h3>
+        <img src="images/milan-1.jpg" alt="Milán" class="day-image">
+        <ul>
+          <li>01:00 – Bus Venecia → Milán</li>
+          <li>06:00 – Llegada a Milán</li>
+          <li>07:00 – Desayuno</li>
+          <li>08:30 – Duomo</li>
+          <li>10:30 – Galería Vittorio Emanuele</li>
+          <li>12:30 – Almuerzo</li>
+          <li>14:00 – Castillo Sforzesco</li>
+          <li>16:00 – Parque Sempione</li>
+          <li>18:00 – Hotel / descanso</li>
+          <li>20:00 – Navigli</li>
+          <li>Noche en Milán</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 13 – Milán + vuelo</h3>
+        <img src="images/milan-2.jpg" alt="Milán + vuelo" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Brera</li>
+          <li>12:00 – Almuerzo</li>
+          <li>13:30 – Traslado al aeropuerto</li>
+          <li>15:30 – Vuelo Milán → París</li>
+          <li>17:00 – Llegada a París</li>
+        </ul>
+        <div class="note">
+          <strong>Opción vuelo:</strong><br>
+          <strong>Opción bus:</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🇫🇷 PARÍS -->
+    <section class="city reveal" id="paris">
+      <h2>🇫🇷 París</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 13 – París (noche)</h3>
+        <img src="images/paris-1.jpg" alt="París noche" class="day-image">
+        <ul>
+          <li>18:30 – Check-in</li>
+          <li>19:30 – Sena</li>
+          <li>21:00 – Torre Eiffel</li>
+          <li>Cena</li>
+          <li>Noche en París</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 14 – París clásico</h3>
+        <img src="images/paris-2.jpg" alt="París clásico" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Louvre</li>
+          <li>13:00 – Tullerías</li>
+          <li>14:30 – Almuerzo</li>
+          <li>16:00 – Île de la Cité</li>
+          <li>18:00 – Crucero Sena</li>
+          <li>20:00 – Cena</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 15 – París + bus</h3>
+        <img src="images/paris-3.jpg" alt="París + bus" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Montmartre</li>
+          <li>12:30 – Almuerzo</li>
+          <li>14:30 – Último paseo</li>
+          <li>16:00 – Recoger equipaje</li>
+          <li>17:00 – Bus París → Barcelona</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 🇪🇸 BARCELONA -->
+    <section class="city reveal" id="barcelona">
+      <h2>🇪🇸 Barcelona</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 16 – Llegada</h3>
+        <img src="images/barcelona-1.jpg" alt="Barcelona llegada" class="day-image">
+        <ul>
+          <li>07:00 – Llegada a Barcelona</li>
+          <li>08:00 – Desayuno</li>
+          <li>09:30 – Barrio Gótico</li>
+          <li>11:30 – La Rambla</li>
+          <li>13:30 – Brunch</li>
+          <li>15:00 – Descanso</li>
+          <li>17:30 – Barceloneta</li>
+          <li>20:00 – Cena</li>
+          <li>Noche en Barcelona</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 17 – Barcelona fuerte</h3>
+        <img src="images/barcelona-2.jpg" alt="Barcelona fuerte" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Sagrada Familia</li>
+          <li>12:00 – Almuerzo</li>
+          <li>13:30 – Park Güell</li>
+          <li>16:30 – El Born</li>
+          <li>19:30 – Cena</li>
+          <li>Noche en Barcelona</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 18 – Barcelona + bus</h3>
+        <img src="images/barcelona-3.jpg" alt="Barcelona + bus" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Montjuïc</li>
+          <li>12:30 – MNAC</li>
+          <li>14:30 – Almuerzo</li>
+          <li>16:00 – Tarde libre</li>
+          <li>20:00 – Cena</li>
+          <li>22:30 – Traslado terminal</li>
+          <li>23:30 – Bus Barcelona → Madrid</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 🇪🇸 MADRID -->
+    <section class="city reveal" id="madrid">
+      <h2>🇪🇸 Madrid</h2>
+
+      <div class="day-card reveal">
+        <h3>Día 19 – Llegada</h3>
+        <img src="images/madrid-1.jpg" alt="Madrid llegada" class="day-image">
+        <ul>
+          <li>07:00 – Llegada a Madrid</li>
+          <li>08:00 – Desayuno</li>
+          <li>09:30 – Prado</li>
+          <li>12:30 – Retiro</li>
+          <li>14:30 – Almuerzo</li>
+          <li>16:30 – Hotel / descanso</li>
+          <li>19:30 – Gran Vía</li>
+          <li>21:00 – Cena</li>
+          <li>Noche en Madrid</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 20 – Madrid completo</h3>
+        <img src="images/madrid-2.jpg" alt="Madrid completo" class="day-image">
+        <ul>
+          <li>08:30 – Desayuno</li>
+          <li>09:30 – Museo Real Madrid</li>
+          <li>11:30 – Plaza Mayor</li>
+          <li>13:30 – Mercado San Miguel</li>
+          <li>16:00 – Últimas compras</li>
+          <li>20:00 – Cena</li>
+          <li>Noche en Madrid</li>
+        </ul>
+      </div>
+
+      <div class="day-card reveal">
+        <h3>Día 21 – Regreso</h3>
+        <img src="images/despedida.jpg" alt="Regreso" class="day-image">
+        <ul>
+          <li>03:00 – Traslado al aeropuerto</li>
+          <li>06:00 – Vuelo Madrid → Amsterdam -> Bogotá</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="fade-in">
+    <p>Hecho con ❤️ para nuestro viaje</p>
+  </footer>
+
+  <script>
+    // Música
+    const music = document.getElementById("bg-music");
+    let playing = false;
+    function toggleMusic() {
+      if (!playing) music.play();
+      else music.pause();
+      playing = !playing;
+    }
+
+    // Animación scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("active");
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
